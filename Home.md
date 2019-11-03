@@ -14,6 +14,6 @@ By Thursday Nov 7 we need to submit:
 
 [2017 New York City Housing and Vacancy Survey Microdata](https://www.census.gov/data/datasets/2017/demo/nychvs/microdata.html)
 
-Possible research questions:
+**Possible research questions:**
 * Does the type of call affect the time EMS arrives? Which calls get the quickest and which calls get the slowest response?
 * Does response time vary by borough/zip code, and thus possibly by income/rent?
