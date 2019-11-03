@@ -1,4 +1,12 @@
 [Instructions for final](https://p8105.com/final_project.html)
+By Thursday Nov 7 we need to submit: 
+* The group members (names and UNIs)
+* The tentative project title
+* The motivation for this project
+* The intended final products
+* The anticipated data sources
+* The planned analyses / visualizations / coding challenges
+* The planned timeline
 
 [NYC EMS Incident Dispatch Data](https://data.cityofnewyork.us/Public-Safety/EMS-Incident-Dispatch-Data/76xm-jjuj)
 
